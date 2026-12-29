@@ -183,7 +183,7 @@ export function GaelHubMusic() {
   return <main className="hub">
     <header className="hub-head">
       <span className="hub-logo"><Music2 size={22} /></span>
-      <div><h1>Gael Hub Music</h1><small>{guild?.name ?? "Discord"}</small></div>
+      <div><h1>Ultron Hub Music</h1><small>{guild?.name ?? "Discord"}</small></div>
       <div className="hub-search">
         <input aria-label="Música ou link"
           placeholder="Nome da música ou link do YouTube…"
@@ -241,7 +241,7 @@ export function GaelHubMusic() {
       <div className="hub-player-track">
         {current?.thumbnail && <img src={thumb(current.thumbnail) ?? undefined} alt="" />}
         <div>
-          <b>{current?.title ?? "Gael Hub Music"}</b>
+          <b>{current?.title ?? "Ultron Hub Music"}</b>
           <small>{current?.uploader ?? guild?.name ?? ""}</small>
         </div>
       </div>
