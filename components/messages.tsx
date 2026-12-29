@@ -131,10 +131,10 @@ function DirectMessage() {
   }
   return <Card>
     <div className="card-head"><div><h2>Mensagem no privado</h2>
-      <p>O Gael manda DM para salabim ou mimas.</p></div></div>
+      <p>O Ultron manda DM para Hyoga ou mimas.</p></div></div>
     <form className="stack editor" onSubmit={(event) => { event.preventDefault(); send(); }}>
       <label>Para<Select value={userId} onChange={(event) => setUserId(event.target.value)}>
-        <option value="1524775374809202819">salabim</option>
+        <option value="1524775374809202819">Hyoga</option>
         <option value="1509917907822317702">mimas</option>
       </Select></label>
       <label>Mensagem<textarea className="field" rows={3} maxLength={2000}
