@@ -38,8 +38,8 @@ export function Shell({ operator, page, children }: { operator: Operator; page: 
   return <div className={`workspace ${collapsed ? "collapsed" : ""} ${mobile ? "menu-open" : ""}`}>
     {mobile && <button aria-label="Fechar menu" className="scrim" onClick={() => setMobile(false)} />}
     <aside className="sidebar" id="navigation">
-      <Link className="brand" href="/painel" onClick={() => setMobile(false)} title="Gael Control Center">
-        <span className="brand-icon"><ShieldHalf size={21} /></span><span className="nav-text">Gael Control Center<small>Integração Aegis</small></span>
+      <Link className="brand" href="/painel" onClick={() => setMobile(false)} title="Ultron Control Center">
+        <span className="brand-icon"><ShieldHalf size={21} /></span><span className="nav-text">Ultron Control Center<small>Integração Aegis</small></span>
       </Link>
       <nav aria-label="Navegação principal">
         {groups.map(({ name, items }) => <div className="nav-group" key={name}>

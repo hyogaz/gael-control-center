@@ -18,14 +18,14 @@ const errors: Record<string, string> = {
 
 export default async function Login({ searchParams }: { searchParams: Promise<{ error?: string; frame_id?: string }> }) {
   const params = await searchParams;
-  // Dentro da Activity do Discord, a raiz é o Gael Hub Music.
+  // Dentro da Activity do Discord, a raiz é o Ultron Hub Music.
   if (params.frame_id) return <GaelHubMusic />;
   if (await session()) redirect("/painel");
   const error = params.error;
   const ready = oauthReady();
   return <main className="login">
     <section className="login-main">
-      <div className="brand"><span className="brand-icon"><ShieldHalf size={22} /></span><span>Gael Control Center<small>Integração Aegis</small></span></div>
+      <div className="brand"><span className="brand-icon"><ShieldHalf size={22} /></span><span>Ultron Control Center<small>Integração Aegis</small></span></div>
       <div className="login-content">
         <div className="eyebrow"><span /> ACESSO OPERACIONAL</div>
         <h1>Entre no painel</h1>
@@ -37,7 +37,7 @@ export default async function Login({ searchParams }: { searchParams: Promise<{ 
           : !ready ? <div role="status" className="notice">Aguardando a configuração do login pelo Discord.</div> : null}
         <small className="privilege"><ShieldCheck size={15} /> Acesso exclusivo para operadores autorizados</small>
       </div>
-      <small className="login-footer">GAEL CONTROL CENTER</small>
+      <small className="login-footer">ULTRON CONTROL CENTER</small>
     </section>
     <aside className="login-art" aria-hidden="true">
       <div className="orbit orbit-one" /><div className="orbit orbit-two" /><div className="orbit orbit-three" />

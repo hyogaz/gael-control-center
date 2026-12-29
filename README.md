@@ -1,4 +1,4 @@
-# Gael Control Center
+# Ultron Control Center
 
 Painel administrativo do Discord que opera com a aplicação **Aegis**, um bot independente. O painel usa Next.js App Router, TypeScript, Tailwind CSS, componentes shadcn/ui, Lucide, Discord.js v14 e SQLite. A estrutura de navegação e cartões usa o [Studio Admin](https://github.com/arhamkhnz/next-shadcn-admin-dashboard) como referência.
 
